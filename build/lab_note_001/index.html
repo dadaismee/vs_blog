@@ -310,7 +310,7 @@
 
     article figure img {
       border-radius: 7.5px;
-      width: 85%;
+      border: 1px dashed blue;
 
       @media (max-width: 700px) {
         width: 100%;
@@ -376,7 +376,14 @@
       width: 100%;
     }
 
-    .hypothesis { display: none; }
+    .hypothesis { 
+			display: none; 
+			position: sticky;
+			width: 50%;
+			opacity: 0.4;
+			top: 300px;
+			right: 60px;
+		}
 
     .epigraph {
       margin: 2em 4em;           /* vertical and horizontal margins */
@@ -529,38 +536,6 @@
     }
     .triple-map .link-label.flag { fill: #e74c3c; }
 
-    .triple-map .arrow { fill: #94a3b8; }
-
-    .triple-map .tm-tooltip {
-      position: fixed;
-      pointer-events: none;
-      max-width: 260px;
-      background: #fff;
-      border: 1px solid #00f;
-      border-radius: 8px;
-      padding: 6px 8px;
-      font-size: 11px;
-      line-height: 1.4;
-      z-index: 30;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-      white-space: normal;
-    }
-    .triple-map .tm-tooltip .tm-rel { font-weight: bold; color: #00f; margin-bottom: 3px; }
-    .triple-map .tm-tooltip .tm-prov-label { font-size: 10px; color: #888; margin: 2px 0; }
-    .triple-map .tm-tooltip .tm-prov { font-style: italic; color: #333; margin: 2px 0; }
-    .triple-map .tm-tooltip .tm-flag { color: #e74c3c; margin-top: 4px; font-weight: bold; }
-    .triple-map .link, .triple-map .link-label, .triple-map .node { cursor: pointer; }
-    .tm-panel {
-      position: fixed; z-index: 40; max-width: 320px; min-width: 220px;
-      background: #fff; border: 1px solid #00f; border-radius: 8px;
-      padding: 8px 10px; font-size: 11px; line-height: 1.4;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
-    }
-    .tm-panel .tm-panel-title { font-weight: bold; color: #00f; margin-bottom: 4px; }
-    .tm-panel .tm-panel-links { font-size: 10px; color: #888; margin: 4px 0 2px; }
-    .tm-panel .tm-panel-item, .tm-panel .tm-panel-link { cursor: pointer; color: #333; margin: 2px 0; }
-    .tm-panel .tm-panel-item:hover, .tm-panel .tm-panel-link:hover { color: #00f; text-decoration: underline; }
-
   </style>
 
   
@@ -586,7 +561,8 @@
 			</div>
 					<article>
 				<div style="display: flex; flex-direction: column; gap: 0px; margin-top: 20px;">
-														</div>
+												<p style="margin: 0px;">Опубликовано: <i>17.11.2026</i></p>
+																			</div>
 				<p><strong>Может ли текст быть интерактивным исследуемым артефактом —
 показывать свою структуру и давать с ней работать прямо в процессе
 чтения?</strong> Я решил это проверить, сделав прототип. Ниже — первый
@@ -683,24 +659,25 @@ href="assets/prop_map_web.mp4">Перемещение по графу
 <li>граф зависимостей понятий: показывает утверждения текста и какие
 высказывания и понятия нужны, чтобы оно было истинным.</li>
 </ul>
-<p>Решил сделать карту аргументов, показывающую высказывания по мере их
-повяления в тексте и отношения между ними: «поддержка», «продолжение» и
-«противоречие»:</p>
+<p>Решил сделать <span id="argmapV0">карту аргументов</span>,
+показывающую высказывания по мере их повяления в тексте и отношения
+между ними: «поддержка», «продолжение» и «противоречие»:</p>
 <figure>
 <video src="assets/argmap.mp4" controls=""><a
 href="assets/argmap.mp4">Карта аргументов</a></video>
 <figcaption aria-hidden="true">Карта аргументов</figcaption>
 </figure>
-<p>Следующий шаг — соединить карту аргументов и онтологию понятий с
-«вертикальным срезом» в бесшовное взаимодействие, протестить вместе с
-людьми и уже потом решать проблему семантики.</p>
+<p><a href="/lab_note_002">Следующий шаг</a> — соединить карту
+аргументов и онтологию понятий с «вертикальным срезом» в бесшовное
+взаимодействие, протестить вместе с людьми и уже потом решать проблему
+семантики.</p>
 <hr />
 <p><a href="/">На главную</a></p>
 			</article>
 		</div>
 		<aside id="triple-map" class="triple-map">
 		</aside>
-		<script src="/assets/propositional-map-rewritten_no-circles.js" defer></script>
+		<!-- <script src="/assets/propositional-map-rewritten_no-circles.js" defer></script> -->
   </div>
 
   </body>
