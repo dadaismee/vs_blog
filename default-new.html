@@ -409,12 +409,6 @@
 		<div class="content">
 		$if(title)$
 			<h1>$title$</h1>
-			<div class="hypothesis">
-				<p>Чтобы прокомментировать любую фразу, выделите её и нажмите <i>Annotate</i></p>
-				<img class="border" src="/assets/annotate.png" alt="Annotate" style="display: flex; justify-self: center; width: 75%;"/>
-			</div>
-		$endif$
-			<article>
 				<div style="display: flex; flex-direction: column; gap: 0px; margin-top: 20px;">
 					$if(published)$
 							<p style="margin: 0px;">Опубликовано: <i>$published$</i></p>
@@ -426,6 +420,12 @@
 					<p style="margin: 0px;"> Читать: <i>$word_count$</i></p>
 					$endif$
 				</div>
+			<div class="hypothesis">
+				<p>Чтобы прокомментировать любую фразу, выделите её и нажмите <i>Annotate</i></p>
+				<img class="border" src="/assets/annotate.png" alt="Annotate" style="display: flex; justify-self: center; width: 75%;"/>
+			</div>
+		$endif$
+			<article>
 				$body$
 			</article>
 		</div>

@@ -640,14 +640,14 @@
   width: 100%">
 		<div class="content">
 					<h1>[LAB002] Навигация по аргументам текста</h1>
+				<div style="display: flex; flex-direction: column; gap: 0px; margin-top: 20px;">
+												<p style="margin: 0px;">Опубликовано: <i>03.12.2026</i></p>
+																			</div>
 			<div class="hypothesis">
 				<p>Чтобы прокомментировать любую фразу, выделите её и нажмите <i>Annotate</i></p>
 				<img class="border" src="/assets/annotate.png" alt="Annotate" style="display: flex; justify-self: center; width: 75%;"/>
 			</div>
 					<article>
-				<div style="display: flex; flex-direction: column; gap: 0px; margin-top: 20px;">
-												<p style="margin: 0px;">Опубликовано: <i>03.12.2026</i></p>
-																			</div>
 				<p>В <a href="/lab_note_001/#argmapV0">предыдущей серии</a> <span
 data-triple="argument_map, represents, proposition_relationship, p1">я
 сделал карту аргументов, которая показывает высказывания и их отношения
@@ -670,8 +670,8 @@ alt="Карта с вложенной структурой" />
 </figure>
 <p>Хотя <span
 data-triple="visual_structure, is_insufficient_for, structure_navigation, p3">карта
-показывала все высказывания, она не помогала понять, <em>где я сейчас в
-этой структуре</em></span>, и создавала визуальный шум. Поэтому <span
+показывала все высказывания, она не помогала понять, где я сейчас в этой
+структуре</span>, и создавала визуальный шум. Поэтому <span
 data-triple="scroll_reveal, allows, structure_navigation, p4">я сделал
 раскрытие по скроллу</span>.</p>
 <figure>
@@ -716,10 +716,10 @@ data-triple="onscreen_passages, does_not_give, structure_navigation, p9">при
 data-triple="structure_navigation, is, proposition_relationship, p10">Нажимая
 на высказывание на карте, я подсознательно ожидаю, что увижу другие
 высказывания, <em>структурно связанные</em> с ним</span>. Значит,</p>
-<p><span
-data-triple="structure_navigation, differs_from, text_navigation, p11"><strong>навигация
+<p><strong><span
+data-triple="structure_navigation, differs_from, text_navigation, p11">навигация
 при чтении и навигация по карте требуют разного поведения
-карты</strong></span>:</p>
+карты</span></strong>:</p>
 <ul>
 <li>первое требует ответа на вопрос «где я в структуре этого
 текста?»</li>
@@ -745,9 +745,9 @@ href="assets/argmap_modeless_scroll.mp4">Безрежимный скролл</a>
 <p>Наконец, нужно было связать карту аргументов и карту понятий из <a
 href="/lab_note_001">прошлой серии</a>, но я не понимал, как это
 продуктивно сделать.</p>
-<p>Я подумал, что внимание к тексту иерархично: движется между самим
-тестом, высказвыаниями в нём и понятиями, из которых состоят
-высказывания<a href="#fn1" class="footnote-ref" id="fnref1"
+<p>Я подумал, что внимание к тексту иерархично: движется между текстом,
+высказываниями и понятиями, из которых состоят высказывания<a
+href="#fn1" class="footnote-ref" id="fnref1"
 role="doc-noteref"><sup>1</sup></a>:</p>
 <div class="sourceCode" id="cb1"><pre
 class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>┌────────────────────────┐</span>
@@ -761,7 +761,7 @@ class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb1-1"><
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>└────────────────────────┘</span></code></pre></div>
 <p>Поэтому я решил сделать так, чтобы при нажатии на высказывание,
 понятия становились кнопками, и можно было перейти к «вертикальному
-срезу» — что говорится от понятии на протяжении текста:</p>
+срезу» — что говорится о понятии на протяжении текста:</p>
 <figure>
 <video src="assets/argmap_conceptmap.mp4" controls=""><a
 href="assets/argmap_conceptmap.mp4">Переключение между высказываниями и
@@ -778,9 +778,9 @@ href="assets/argmap_conceptmap.mp4">Переключение между выск
 what you know to be only a few simple tasks that you’d like to add to
 the repertory of your system. — location: 156 ^ref-56708</p>
 </blockquote>
-<p>Это породило гипотезу о том, насколько триплы выразительны и можно ли
-в принципе свести разные формы высказываний — с долженствованием,
-например — к ним.</p>
+<p>Это породило гипотезу о том, <em>насколько триплы выразительны</em> и
+можно ли в принципе свести разные формы высказываний — с
+долженствованием, например — к ним.</p>
 <p>Остановился на том, что чтобы это выяснить, нужна оффлайн-LLM —
 вычленять триплы из текстов.</p>
 <hr />

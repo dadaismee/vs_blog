@@ -14,7 +14,7 @@ LLM-приложение на Electron + Python, которое превраща
 - **Фильтры по людям и темам** позволяют видеть только нужные линии переписки
 
 <figure>
-<video src="/assets/timeline.mp4" controls="" style="width:100%; max-width:720px;"></video>
+<video src="/assets/timeline_cut.mp4" controls="" style="width:100%; max-width:720px;"></video>
 </figure>
 
 ## Результат

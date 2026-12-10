@@ -14,7 +14,7 @@ summary:
 
 ![Карта с вложенной структурой](assets/argmap_structure.png)
 
-Хотя [карта показывала все высказывания, она не помогала понять, *где я сейчас в этой структуре*]{data-triple="visual_structure, is_insufficient_for, structure_navigation, p3"}, и создавала визуальный шум. Поэтому [я сделал раскрытие по скроллу]{data-triple="scroll_reveal, allows, structure_navigation, p4"}.
+Хотя [карта показывала все высказывания, она не помогала понять, где я сейчас в этой структуре]{data-triple="visual_structure, is_insufficient_for, structure_navigation, p3"}, и создавала визуальный шум. Поэтому [я сделал раскрытие по скроллу]{data-triple="scroll_reveal, allows, structure_navigation, p4"}.
 
 ![Полное раскрытие по скроллу](assets/argmap_full_scroll-reveal.mp4)
 
@@ -32,7 +32,7 @@ summary:
 
 [Нажимая на высказывание на карте, я подсознательно ожидаю, что увижу другие высказывания, *структурно связанные* с ним]{data-triple="structure_navigation, is, proposition_relationship, p10"}. Значит, 
 
-[**навигация при чтении и навигация по карте требуют разного поведения карты**]{data-triple="structure_navigation, differs_from, text_navigation, p11"}:
+**[навигация при чтении и навигация по карте требуют разного поведения карты]{data-triple="structure_navigation, differs_from, text_navigation, p11"}**:
 
 - первое требует ответа на вопрос «где я в структуре этого текста?»
 - второе — на вопрос «как это высказывание связано с другими в этом тексте?»
